@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Tiko</title>
+  <style>
+    :root {
+      --bg: #FAF6F1;
+      --card: #F4EDE5;
+      --ink: #231A15;
+      --muted: #6B5B50;
+      --accent: #C1552E;
+      --border: #E6DBD0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171210;
+        --card: #221B17;
+        --ink: #F3ECE6;
+        --muted: #B9A89C;
+        --accent: #F08A63;
+        --border: #3A2E28;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin: 0 0 8px;
+      line-height: 1.2;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.12rem;
+      margin: 0 0 8px;
+    }
+    p, li {
+      margin: 0 0 8px;
+      font-size: 0.98rem;
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 600;
+    }
+    tr:last-child td { border-bottom: none; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">NO ADS &bull; LOCAL TIMER DATA</span>
+      <h1>Privacy Policy for Tiko</h1>
+      <p class="meta">
+        Effective Date: January 1, 2027 &middot; App Version: 1.0.3 &middot; Developer / Data Fiduciary: Sumit Saha &middot; Grievance Email: <a href="mailto:saha88360@gmail.com">saha88360@gmail.com</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Overview &amp; What Stays Local on Your Device</h2>
+      <p>
+        Tiko is a mindful Pomodoro and custom interval timer app developed by <strong>Sumit Saha</strong>.
+        We do not operate any backend server, require any user account or login, or upload your productivity records.
+      </p>
+      <p>
+        All core timer data is stored strictly in app-private storage on your device using Android Jetpack DataStore and internal app files:
+      </p>
+      <ul>
+        <li>Timer presets (focus, short break, long break durations, round counts, auto-start settings)</li>
+        <li>Current countdown state so your timer stays accurate if the screen turns off or the phone restarts</li>
+        <li>Optional session task labels you type</li>
+        <li>Completed session history, daily focus goals, and streak counts</li>
+        <li>Preferences such as theme choice, app language, keep-screen-on toggle, alert sound, and vibration</li>
+        <li>Copies of custom audio ringtones you choose to import from your device</li>
+      </ul>
+      <p style="margin-top: 10px;">
+        Android cloud backup is disabled so your local records are never uploaded automatically. The timer works fully offline.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. No Ads in This Release (v1.0.3)</h2>
+      <p>
+        <strong>Tiko v1.0.3 contains no advertisements</strong> and does not display any ad consent screen.
+        No ad requests are made, and no personal data, usage analytics, or device identifiers are collected,
+        transmitted, or shared with us or any third party in this release.
+      </p>
+      <p>
+        For maintainability and easier potential future updates, the advertising SDK and its manifest permissions
+        (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and <code>com.google.android.gms.permission.AD_ID</code>)
+        remain bundled but <strong>dormant and completely disabled</strong> in v1.0.3. If ads are ever re-enabled in a
+        future version, Tiko will ask for your consent before loading any ads and will update this Privacy Policy and
+        store listing beforehand.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Custom Audio &amp; Ringtones (Zero Upload, Zero Storage Permission)</h2>
+      <p>
+        When you choose <strong>Add ringtone</strong>, Tiko opens Android&rsquo;s built-in system file picker
+        (<code>ACTION_OPEN_DOCUMENT</code>, <code>audio/*</code>). No broad storage or media permissions are requested.
+      </p>
+      <ul>
+        <li>The selected audio file is copied strictly into Tiko&rsquo;s private app storage on your device so it can play when your timer ends—even with the screen off or in the background.</li>
+        <li>Selected audio files are <strong>never uploaded, transmitted, scanned, or shared</strong> with us or any third party.</li>
+        <li>You are solely responsible for the audio files you select and for ensuring you have the right or permission to use them.</li>
+        <li>If a custom audio file fails to load or play, Tiko automatically falls back to its built-in default chime.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Why Each Permission Is Used</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Internet &amp; Network State (Dormant)</strong><br /><code>INTERNET</code><br /><code>ACCESS_NETWORK_STATE</code></td>
+            <td>Unused in v1.0.3. No network requests are made in this release; retained only in the manifest for potential future updates.</td>
+          </tr>
+          <tr>
+            <td><strong>Advertising ID (Dormant)</strong><br /><code>com.google.android.gms.permission.AD_ID</code></td>
+            <td>Unused in v1.0.3. Retained from the disabled advertising library for potential future updates; not read or transmitted in this release.</td>
+          </tr>
+          <tr>
+            <td><strong>Notifications</strong><br /><code>POST_NOTIFICATIONS</code></td>
+            <td>Shows your live countdown notification when the screen is off or you switch apps, and notifies you when a session ends with a Dismiss action. Optional—Tiko still works if denied.</td>
+          </tr>
+          <tr>
+            <td><strong>Exact Alarms</strong><br /><code>SCHEDULE_EXACT_ALARM</code></td>
+            <td>Optional permission so completion alerts ring at the exact second during battery-saving mode. If denied, Tiko falls back to standard Android scheduling.</td>
+          </tr>
+          <tr>
+            <td><strong>Foreground Service</strong><br /><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_SPECIAL_USE</code></td>
+            <td>Keeps an active user-started countdown timer running reliably in the background with quick notification controls.</td>
+          </tr>
+          <tr>
+            <td><strong>Vibration</strong><br /><code>VIBRATE</code></td>
+            <td>Provides gentle optional vibration feedback when a session ends.</td>
+          </tr>
+          <tr>
+            <td><strong>Boot Completed</strong><br /><code>RECEIVE_BOOT_COMPLETED</code></td>
+            <td>Restores an active timer&rsquo;s alarm and notification after a device reboot or app update.</td>
+          </tr>
+          <tr>
+            <td><strong>No Storage Permissions</strong></td>
+            <td>Tiko explicitly does <strong>not</strong> request <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>, or <code>READ_MEDIA_AUDIO</code>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>5. India DPDP Act, 2023 &amp; IT Act, 2000 Rights</h2>
+      <p>
+        Tiko is designed to comply with India&rsquo;s <strong>Digital Personal Data Protection (DPDP) Act, 2023</strong>
+        and the <strong>Information Technology Act, 2000</strong> (and applicable IT Rules). In v1.0.3, Tiko does not
+        collect or transmit personal data. As a Data Principal, you have the right to:
+      </p>
+      <ul>
+        <li><strong>Notice &amp; Consent:</strong> If any future release introduces advertising or data processing, you will receive clear notice and consent choices before any data is processed.</li>
+        <li><strong>Access, Correction &amp; Erasure:</strong> View, edit, or permanently erase all local presets, history, streaks, preferences, and custom tones inside the app at any time.</li>
+        <li><strong>Permission Control:</strong> Withdraw optional Android permissions (notifications, exact alarms) anytime via Android Settings.</li>
+        <li><strong>Grievance Redressal:</strong> Contact our Grievance Officer listed in Section 8 below.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. How to Delete Your Data</h2>
+      <ul>
+        <li><strong>Delete a single custom tone:</strong> Open <strong>Settings &rarr; Completion alert sound</strong> and tap the <strong>Delete</strong> icon beside that tone.</li>
+        <li><strong>Delete all local app data:</strong> Open <strong>Settings &rarr; Clear all data</strong> to permanently remove presets, history, streaks, preferences, and all imported custom audio files.</li>
+        <li><strong>Uninstall Tiko:</strong> Uninstalling the app permanently erases all local data and copied files from your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If future updates change how Tiko handles data, advertising, or permissions, we will update this page and the
+        in-app Privacy Policy with a revised effective date.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Contact &amp; Grievance Redressal Officer</h2>
+      <p>
+        For privacy inquiries, data rights requests, or grievances under India&rsquo;s DPDP Act, 2023 and IT Act, 2000, please contact:
+      </p>
+      <ul>
+        <li><strong>Name / Grievance Officer:</strong> Sumit Saha</li>
+        <li><strong>Email:</strong> <a href="mailto:saha88360@gmail.com">saha88360@gmail.com</a></li>
+      </ul>
+      <p style="margin-top: 8px;">
+        We aim to acknowledge and resolve grievances promptly within 7 days and in accordance with applicable statutory timelines under Indian law.
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2027 Sumit Saha &middot; Tiko Focus Timer (v1.0.3)
+    </footer>
+  </main>
+</body>
+</html>
